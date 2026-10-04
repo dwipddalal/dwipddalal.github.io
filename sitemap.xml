@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://dwipddalal.github.io/</loc>
     <lastmod>2026-09-11</lastmod>
@@ -8,9 +8,38 @@
   </url>
   <url>
     <loc>https://dwipddalal.github.io/AgentNav/</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/verbalization-of-path-overview.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/agentnav-state-transition.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/citynav-vienna-routes.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/citynav-path-new-york-times-square.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/citynav-path-tokyo-akihabara.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/citynav-path-vienna-belvedere-palace.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://dwipddalal.github.io/AgentNav/static/images/citynav-path-sao-paulo-ponte-estaiada.png</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://dwipddalal.github.io/AgentNav/Resources/demo_thumbnail.png</video:thumbnail_loc>
+      <video:title>AgentNav demo: MLLM city navigation with Verbalization of Path</video:title>
+      <video:description>Demo of AgentNav navigating a real city from street-level images using Verbalization of Path (VoP), EACL 2026.</video:description>
+      <video:content_loc>https://dwipddalal.github.io/AgentNav/Resources/demo_full.mp4</video:content_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-03-23T19:33:50+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://dwipddalal.github.io/AgentNav/CityNav_EACL2026.pdf</loc>

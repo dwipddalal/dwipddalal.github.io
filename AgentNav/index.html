@@ -15,18 +15,20 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="Can MLLMs Find Their Way in a City? Exploring Emergent Navigation from Web-Scale Knowledge">
   <meta property="og:description" content="EACL 2026 Oral. Verbalization of Path (VoP) elicits city-scale cognitive maps from MLLMs for zero-shot city navigation on Google Street View.">
+  <meta property="og:video" content="https://dwipddalal.github.io/AgentNav/Resources/demo_full.mp4">
+  <meta property="og:video:type" content="video/mp4">
   <meta property="og:url" content="https://dwipddalal.github.io/AgentNav/">
-  <meta property="og:image" content="https://dwipddalal.github.io/images/CityNav_2.png">
-  <meta property="og:image:width" content="2648">
-  <meta property="og:image:height" content="1356">
-  <meta property="og:image:alt" content="CityNav visual navigation task and AgentNav route planning in a city">
+  <meta property="og:image" content="https://dwipddalal.github.io/AgentNav/static/images/verbalization-of-path-overview.png">
+  <meta property="og:image:width" content="2400">
+  <meta property="og:image:height" content="1244">
+  <meta property="og:image:alt" content="Verbalization of Path (VoP): an MLLM agent navigates Lower Manhattan to One World Trade Center from intersection images alone">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Can MLLMs Find Their Way in a City? (EACL 2026 Oral)">
   <meta name="twitter:description" content="Verbalization of Path (VoP) elicits city-scale cognitive maps from MLLMs for zero-shot city navigation. CityNav benchmark on Google Street View.">
-  <meta name="twitter:image" content="https://dwipddalal.github.io/images/CityNav_2.png">
-  <meta name="twitter:image:alt" content="CityNav visual navigation task and AgentNav route planning in a city">
+  <meta name="twitter:image" content="https://dwipddalal.github.io/AgentNav/static/images/verbalization-of-path-overview.png">
+  <meta name="twitter:image:alt" content="Verbalization of Path (VoP): an MLLM agent navigates Lower Manhattan to One World Trade Center from intersection images alone">
 
   <!-- Google Scholar / Highwire Press citation metadata -->
   <meta name="citation_title" content="Can MLLMs Find Their Way in a City? Exploring Emergent Navigation from Web-Scale Knowledge">
@@ -59,7 +61,7 @@
       "mainEntity": {
         "@id": "https://dwipddalal.github.io/AgentNav/#article"
       },
-      "dateModified": "2026-09-10"
+      "dateModified": "2026-10-03"
     },
     {
       "@type": "ScholarlyArticle",
@@ -114,7 +116,56 @@
         "encodingFormat": "application/pdf",
         "contentUrl": "https://dwipddalal.github.io/AgentNav/CityNav_EACL2026.pdf"
       },
-      "image": "https://dwipddalal.github.io/images/CityNav_2.png",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/verbalization-of-path-overview.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/verbalization-of-path-overview.png",
+          "width": 2400,
+          "height": 1244,
+          "caption": "Verbalization of Path (VoP) elicits city-scale cognitive maps from MLLMs for city navigation in the wild; the agent sees only intersection images and the destination."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/agentnav-state-transition.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/agentnav-state-transition.png",
+          "width": 2400,
+          "height": 1059,
+          "caption": "One AgentNav state transition: the agent perceives visual cues, refers to its memory, and uses Verbalization of Path to choose the next street."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-new-york-times-square.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-new-york-times-square.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in New York to Times Square."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-tokyo-akihabara.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-tokyo-akihabara.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in Tokyo to Akihabara."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-vienna-belvedere-palace.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-vienna-belvedere-palace.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in Vienna to Belvedere Palace."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-sao-paulo-ponte-estaiada.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-sao-paulo-ponte-estaiada.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in São Paulo to Ponte Estaiada."
+        }
+      ],
       "datePublished": "2026-03",
       "publisher": {
         "@type": "Organization",
@@ -179,7 +230,10 @@
           "@type": "Thing",
           "name": "Multimodal large language models"
         }
-      ]
+      ],
+      "video": {
+        "@id": "https://dwipddalal.github.io/AgentNav/#demo-video"
+      }
     },
     {
       "@type": "Dataset",
@@ -255,7 +309,49 @@
         "Success weighted by Path Length (SPL)",
         "Decision Accuracy"
       ],
-      "disambiguatingDescription": "The CityNav benchmark introduced by Dalal, Mishra, Ahuja, and Jojic for MLLM navigation using Google Street View in four cities (EACL 2026)."
+      "disambiguatingDescription": "The CityNav benchmark introduced by Dalal, Mishra, Ahuja, and Jojic for MLLM navigation using Google Street View in four cities (EACL 2026).",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-vienna-routes.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-vienna-routes.png",
+          "width": 1600,
+          "height": 1112,
+          "caption": "CityNav routes in Vienna. Black dots mark starting points; red markers mark destinations."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-new-york-times-square.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-new-york-times-square.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in New York to Times Square."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-tokyo-akihabara.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-tokyo-akihabara.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in Tokyo to Akihabara."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-vienna-belvedere-palace.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-vienna-belvedere-palace.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in Vienna to Belvedere Palace."
+        },
+        {
+          "@type": "ImageObject",
+          "contentUrl": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-sao-paulo-ponte-estaiada.png",
+          "url": "https://dwipddalal.github.io/AgentNav/static/images/citynav-path-sao-paulo-ponte-estaiada.png",
+          "width": 1080,
+          "height": 1080,
+          "caption": "AgentNav navigation path in São Paulo to Ponte Estaiada."
+        }
+      ]
     },
     {
       "@type": "SoftwareSourceCode",
@@ -268,786 +364,331 @@
       "citation": {
         "@id": "https://dwipddalal.github.io/AgentNav/#article"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://dwipddalal.github.io/AgentNav/#demo-video",
+      "name": "AgentNav demo: MLLM city navigation with Verbalization of Path",
+      "description": "Demo of AgentNav navigating a real city from street-level images using Verbalization of Path (VoP), from the EACL 2026 paper “Can MLLMs Find Their Way in a City? Exploring Emergent Navigation from Web-Scale Knowledge”.",
+      "thumbnailUrl": "https://dwipddalal.github.io/AgentNav/Resources/demo_thumbnail.png",
+      "contentUrl": "https://dwipddalal.github.io/AgentNav/Resources/demo_full.mp4",
+      "uploadDate": "2026-03-23T19:33:50Z",
+      "duration": "PT46S",
+      "inLanguage": "en",
+      "isFamilyFriendly": true,
+      "about": {
+        "@id": "https://dwipddalal.github.io/AgentNav/#article"
+      }
     }
   ]
 }
   </script>
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>CityNav: Can MLLMs Find Their Way in a City? | EACL 2026</title>
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
-
-  <!-- Splide CSS -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/splidejs/3.6.12/css/splide.min.css">
-  <link rel="stylesheet" href="components/carousel-component.css">
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      fetch('header.html')
-        .then(response => {
-          if (!response.ok) {
-            throw new Error('Network response was not ok');
-          }
-          return response.text();
-        })
-        .then(html => {
-          document.getElementById('header').innerHTML = html;
-        })
-        .catch(error => {
-          console.error('Error loading header:', error);
-        });
-    });
-  </script>
-  <script src="components/carousel-component.js"></script>
-  <script>
-    const videoData = {
-      demoCarousel: [
-        { video: "Resources/gpt-5-One-World-Trade-Center-path-01-s2000-d150_20251209_213211_filtered_24fps_compressed_240p.mp4", label: "One World Trade Center", speed: "1x" },
-        { video: "Resources/gpt-5-Times-Square-path-01-s2000-d150_20251209_215920_filtered_24fps_compressed_240p.mp4", label: "Times Square", speed: "1x" },
-        { video: "Resources/gpt-5-Rockefeller-Center-path-01-s2000-d150_20251209_233455_filtered_24fps_compressed_240p.mp4", label: "Rockefeller Center", speed: "1x" },
-        { video: "Resources/gpt-5-Empire-State-Building-path-01-s2000-d150_20251210_005935_filtered_24fps_compressed_240p.mp4", label: "Empire State Building", speed: "1x" },
-        { video: "Resources/gpt-5-Grand-Central-Terminal-path-01-s2000-d150_20251210_002247_filtered_24fps_compressed_240p.mp4", label: "Grand Central Terminal", speed: "1x" },
-        { video: "Resources/gpt-5-Washington-Square-Park-path-01-s2000-d150_20251209_231646_filtered_24fps_compressed_240p.mp4", label: "Washington Square Park", speed: "1x" },
-        { video: "Resources/gpt-5-Flatiron-Building-path-01-s2000-d150_20251210_004651_filtered_24fps_compressed_240p.mp4", label: "Flatiron Building", speed: "1x" },
-        { video: "Resources/gpt-5-The-Met-path-01-s2000-d150_20251210_011035_filtered_24fps_compressed_240p.mp4", label: "The Met", speed: "1x" }
-      ]
-    };
-
-    document.addEventListener('DOMContentLoaded', function () {
-      new VideoCarousel('#demoCarousel', videoData.demoCarousel, {}, true);
-    });
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Doto:wght@400;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
 </head>
-
 <body>
-  <div id="header"></div>
 
-  <!-- Title Section -->
-  <section class="hero" style="padding-top: 0%;">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">
-              Can MLLMs Find Their Way in a City? Exploring Emergent Navigation from Web-Scale Knowledge
-            </h1>
-            <div class="is-size-5" style="margin-bottom: 1rem;">
-              <span class="tag is-success is-medium" style="background-color: #059669; color: white; font-weight: bold;">
-                Accepted at EACL 2026 (Oral)
-              </span>
-            </div>
-            <div class="is-size-5 publication-authors">
-              <span class="px-2">Dwip Dalal<sup>*,†,1</sup></span>
-              <span class="px-2">Utkarsh Mishra<sup>*,2</sup></span>
-              <span class="px-2">Narendra Ahuja<sup>1</sup></span>
-              <span class="px-2">Nebojsa Jojic<sup>3</sup></span>
-            </div>
+<div class="entrance" aria-label="AgentNav navigation videos">
+  <div class="typing-overlay">
+    <div class="typing-text">AgentNav</div>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">One World Trade Center - Path 01</div>
+    <video src="Resources/gpt-5-One-World-Trade-Center-path-01-s2000-d150_20251209_213211_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile">
+    <div class="entrance-label">One World Trade Center - Path 02</div>
+    <video src="Resources/gpt-5-One-World-Trade-Center-path-01-s2000-d150_20251209_214915_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Rockefeller Center - Path 01</div>
+    <video src="Resources/gpt-5-Rockefeller-Center-path-01-s2000-d150_20251209_233455_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Rockefeller Center - Path 02</div>
+    <video src="Resources/gpt-5-Rockefeller-Center-path-01-s2000-d150_20251209_234256_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile">
+    <div class="entrance-label">Rockefeller Center - Path 03</div>
+    <video src="Resources/gpt-5-Rockefeller-Center-path-01-s2000-d150_20251209_235229_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Times Square - Path 01</div>
+    <video src="Resources/gpt-5-Times-Square-path-01-s2000-d150_20251209_215920_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Times Square - Path 02</div>
+    <video src="Resources/gpt-5-Times-Square-path-01-s2000-d150_20251209_225804_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile">
+    <div class="entrance-label">Times Square - Path 03</div>
+    <video src="Resources/gpt-5-Times-Square-path-01-s2000-d150_20251209_230657_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Washington Square Park - Path 01</div>
+    <video src="Resources/gpt-5-Washington-Square-Park-path-01-s2000-d150_20251209_231646_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Washington Square Park - Path 02</div>
+    <video src="Resources/gpt-5-Washington-Square-Park-path-01-s2000-d150_20251209_232658_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile">
+    <div class="entrance-label">Empire State Building - Path 01</div>
+    <video src="Resources/gpt-5-Empire-State-Building-path-01-s2000-d150_20251210_005935_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Flatiron Building - Path 01</div>
+    <video src="Resources/gpt-5-Flatiron-Building-path-01-s2000-d150_20251210_004651_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">Grand Central Terminal - Path 01</div>
+    <video src="Resources/gpt-5-Grand-Central-Terminal-path-01-s2000-d150_20251210_002247_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile">
+    <div class="entrance-label">Madison Square Garden - Path 01</div>
+    <video src="Resources/gpt-5-Madison-Square-Garden-path-01-s2000-d150_20251210_003255_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile bright">
+    <div class="entrance-label">United Nations HQ - Path 01</div>
+    <video src="Resources/gpt-5-United-Nations-Headquarters-path-01-s2000-d1_20251210_000018_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+  <div class="entrance-tile">
+    <div class="entrance-label">The Met - Path 01</div>
+    <video src="Resources/gpt-5-The-Met-path-01-s2000-d150_20251210_011035_filtered_24fps_compressed_240p.mp4" autoplay loop muted playsinline preload="auto"></video>
+  </div>
+</div>
 
-            <div class="is-size-5 publication-authors">
-              <span style="color: rgb(145, 143, 143);" class="px-4">1. University of Illinois Urbana-Champaign</span>
-              <span style="color: rgb(145, 143, 143);" class="px-4">2. Texas A&M University</span>
-              <span style="color: rgb(145, 143, 143);" class="px-4">3. Microsoft Research, Redmond</span>
-              <span style="color: rgb(106, 101, 101);" class="eql-cntrb"><small><br><sup>*</sup>Equal Contribution.</small></span>
-              <span style="color: rgb(106, 101, 101);" class="eql-cntrb"><small><br><sup>†</sup>Work performed during internship at Microsoft Research.</small></span>
-            </div>
+<aside class="sidenav" id="sidenav" aria-label="Section navigation">
+  <div class="sidenav-body">
+  <div class="sidenav-title">AgentNav</div>
+  <a href="#demo">Demo</a>
+  <a href="#in-action">In Action</a>
+  <a href="#abstract">Abstract</a>
+  <a href="#method">Method</a>
+  <a href="#citynav">CityNav Benchmark</a>
+  <a href="#examples">Example Paths</a>
+  <a href="#results">Results</a>
+  <a href="#BibTeX">BibTeX</a>
+  </div>
+</aside>
 
-            <div class="column has-text-centered">
-              <div class="publication-links">
-                <span class="link-block">
-                  <a href="https://aclanthology.org/2026.eacl-long.387/"
-                     class="external-link button is-normal is-rounded is-dark"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                    </span>
-                    <span>Paper (EACL 2026)</span>
-                  </a>
-                </span>
+<header class="hero">
+<div class="hero-inner">
+  <h1 class="title">Can MLLMs Find Their Way in a City? Exploring Emergent Navigation from Web-Scale Knowledge</h1>
+  <p class="venue">EACL 2026 &middot; Oral</p>
+  <p class="authors">
+    <a href="https://dwipddalal.github.io/" target="_blank" rel="noopener">Dwip Dalal</a><sup>*,&dagger;,1</sup>,
+    <a href="https://utkarsh-mishra444.github.io/" target="_blank" rel="noopener">Utkarsh Mishra</a><sup>*,2</sup>,
+    <a href="https://vision.ai.illinois.edu/narendra-ahuja/" target="_blank" rel="noopener">Narendra Ahuja</a><sup>1</sup>,
+    <a href="https://www.microsoft.com/en-us/research/people/jojic/" target="_blank" rel="noopener">Nebojsa Jojic</a><sup>3</sup>
+  </p>
+  <p class="affiliations"><sup>1</sup>University of Illinois Urbana-Champaign &nbsp;&nbsp; <sup>2</sup>Texas A&amp;M University &nbsp;&nbsp; <sup>3</sup>Microsoft Research, Redmond</p>
+  <p class="affiliations note"><sup>*</sup>Equal contribution &nbsp;&nbsp; <sup>&dagger;</sup>Work performed during internship at Microsoft Research</p>
+  <p class="hero-btns">
+    <a class="btn" href="https://aclanthology.org/2026.eacl-long.387/" target="_blank" rel="noopener">📄 Paper (EACL 2026)</a>
+    <a class="btn" href="https://arxiv.org/abs/2512.15933" target="_blank" rel="noopener">📜 arXiv</a>
+    <a class="btn" href="https://github.com/Utkarsh-Mishra444/Sparsely-Grounded-Long-Range-Navigation" target="_blank" rel="noopener">💻 Code</a>
+    <a class="btn" href="https://forms.gle/8HxXGhsdwBtw9mN37" target="_blank" rel="noopener">🗂️ Dataset</a>
+    <a class="btn" href="#BibTeX">📚 BibTeX</a>
+  </p>
+</div>
+</header>
 
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/2512.15933"
-                     class="external-link button is-normal is-rounded is-dark"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                    <span class="icon">
-                      <i class="ai ai-arxiv"></i>
-                    </span>
-                    <span>arXiv</span>
-                  </a>
-                </span>
+<hr>
 
-                <span class="link-block">
-                  <a href="https://github.com/Utkarsh-Mishra444/Sparsely-Grounded-Long-Range-Navigation/" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
+<section id="demo" class="section">
+  <h2>Demo</h2>
+  <video class="presentation-video" muted loop playsinline preload="none" data-src="Resources/demo_full.mp4" aria-label="AgentNav navigation demo"></video>
+</section>
 
-                <span class="link-block">
-                  <a href="https://forms.gle/8HxXGhsdwBtw9mN37" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-database"></i>
-                    </span>
-                    <span>Dataset</span>
-                  </a>
-                </span>
+<hr>
 
-                <span class="link-block">
-                  <a href="#BibTeX" class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fas fa-quote-left"></i>
-                    </span>
-                    <span>Bibtex</span>
-                  </a>
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="in-action" class="section">
+  <h2>AgentNav in Action</h2>
+  <div class="marquee-wrap">
+    <div class="marquee"><div class="marquee-track">
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-One-World-Trade-Center-path-01-s2000-d150_20251209_213211_filtered_24fps_compressed_240p.mp4"></video><figcaption>One World Trade Center</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Times-Square-path-01-s2000-d150_20251209_215920_filtered_24fps_compressed_240p.mp4"></video><figcaption>Times Square</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Rockefeller-Center-path-01-s2000-d150_20251209_233455_filtered_24fps_compressed_240p.mp4"></video><figcaption>Rockefeller Center</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Empire-State-Building-path-01-s2000-d150_20251210_005935_filtered_24fps_compressed_240p.mp4"></video><figcaption>Empire State Building</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Grand-Central-Terminal-path-01-s2000-d150_20251210_002247_filtered_24fps_compressed_240p.mp4"></video><figcaption>Grand Central Terminal</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Washington-Square-Park-path-01-s2000-d150_20251209_231646_filtered_24fps_compressed_240p.mp4"></video><figcaption>Washington Square Park</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Flatiron-Building-path-01-s2000-d150_20251210_004651_filtered_24fps_compressed_240p.mp4"></video><figcaption>Flatiron Building</figcaption></figure>
+      <figure class="mq-item"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-The-Met-path-01-s2000-d150_20251210_011035_filtered_24fps_compressed_240p.mp4"></video><figcaption>The Met</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-One-World-Trade-Center-path-01-s2000-d150_20251209_213211_filtered_24fps_compressed_240p.mp4"></video><figcaption>One World Trade Center</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Times-Square-path-01-s2000-d150_20251209_215920_filtered_24fps_compressed_240p.mp4"></video><figcaption>Times Square</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Rockefeller-Center-path-01-s2000-d150_20251209_233455_filtered_24fps_compressed_240p.mp4"></video><figcaption>Rockefeller Center</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Empire-State-Building-path-01-s2000-d150_20251210_005935_filtered_24fps_compressed_240p.mp4"></video><figcaption>Empire State Building</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Grand-Central-Terminal-path-01-s2000-d150_20251210_002247_filtered_24fps_compressed_240p.mp4"></video><figcaption>Grand Central Terminal</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Washington-Square-Park-path-01-s2000-d150_20251209_231646_filtered_24fps_compressed_240p.mp4"></video><figcaption>Washington Square Park</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-Flatiron-Building-path-01-s2000-d150_20251210_004651_filtered_24fps_compressed_240p.mp4"></video><figcaption>Flatiron Building</figcaption></figure>
+      <figure class="mq-item" aria-hidden="true"><video muted loop playsinline preload="none" data-src="Resources/gpt-5-The-Met-path-01-s2000-d150_20251210_011035_filtered_24fps_compressed_240p.mp4"></video><figcaption>The Met</figcaption></figure>
+    </div></div>
+    <button class="marquee-btn prev" type="button" aria-label="Scroll left">&#8592;</button>
+    <button class="marquee-btn next" type="button" aria-label="Scroll right">&#8594;</button>
+  </div>
+  <p class="marquee-note">AgentNav with GPT-5 navigating to New York landmarks using only visual observations and internal reasoning.</p>
+</section>
 
-  <!-- Demo Video -->
-  <section class="section" style="padding-top: 1rem; padding-bottom: 1rem;">
-    <div class="container is-max-desktop">
-      <video autoplay loop muted playsinline style="width:100%; border-radius: 8px;">
-        <source src="Resources/demo_full.mp4" type="video/mp4">
-      </video>
-    </div>
-  </section>
+<hr>
 
-  <!-- Abstract Section -->
-  <section class="section hero is-light">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          <h2 class="title is-3">Abstract</h2>
-          <div class="content has-text-justified">
-            <p>
-              Leveraging multimodal large language models (MLLMs) to develop embodied agents offers significant promise for addressing complex real-world tasks. However, current evaluation benchmarks remain predominantly language-centric or heavily reliant on simulated environments, rarely probing the nuanced, <strong>knowledge-intensive reasoning</strong> essential for practical, real-world scenarios.
-            </p>
-            <p>
-              To bridge this critical gap, we introduce the task of <strong>Sparsely Grounded Visual Navigation</strong>, explicitly designed to evaluate the sequential decision-making abilities of MLLMs in challenging, knowledge-intensive real-world environments. We operationalize this task with <strong>CityNav</strong>, a comprehensive benchmark encompassing <strong>four diverse global cities</strong>, specifically constructed to assess raw MLLM-driven agents in city navigation.
-            </p>
-            <p>
-              Agents are required to rely solely on visual inputs and internal multimodal reasoning to sequentially navigate <strong>50+ decision points</strong> without additional environmental annotations or specialized architectural modifications. Crucially, agents must autonomously achieve localization through interpreting city-specific cues and recognizing landmarks, perform spatial reasoning, and strategically plan and execute routes to their destinations.
-            </p>
-            <p>
-              Through extensive evaluations, we demonstrate that current state-of-the-art MLLMs and standard reasoning techniques (e.g., Chain-of-Thought, Reflection) significantly underperform in this challenging setting. To address this, we propose <strong>Verbalization of Path (VoP)</strong>, which explicitly grounds the agent's internal reasoning by probing an explicit cognitive map from the MLLM, substantially enhancing navigation success.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="abstract" class="section">
+  <h2>Abstract</h2>
+  <p>
+    Leveraging multimodal large language models (MLLMs) to develop embodied agents offers significant promise for addressing complex real-world tasks. However, current evaluation benchmarks remain predominantly language-centric or heavily reliant on simulated environments, rarely probing the nuanced, <strong>knowledge-intensive reasoning</strong> essential for practical, real-world scenarios.
+  </p>
+  <p>
+    To bridge this critical gap, we introduce the task of <strong>Sparsely Grounded Visual Navigation</strong>, explicitly designed to evaluate the sequential decision-making abilities of MLLMs in challenging, knowledge-intensive real-world environments. We operationalize this task with <strong>CityNav</strong>, a comprehensive benchmark encompassing <strong>four diverse global cities</strong>, specifically constructed to assess raw MLLM-driven agents in city navigation.
+  </p>
+  <p>
+    Agents are required to rely solely on visual inputs and internal multimodal reasoning to sequentially navigate <strong>50+ decision points</strong> without additional environmental annotations or specialized architectural modifications. Crucially, agents must autonomously achieve localization through interpreting city-specific cues and recognizing landmarks, perform spatial reasoning, and strategically plan and execute routes to their destinations.
+  </p>
+  <p>
+    Through extensive evaluations, we demonstrate that current state-of-the-art MLLMs and standard reasoning techniques (e.g., Chain-of-Thought, Reflection) significantly underperform in this challenging setting. To address this, we propose <strong>Verbalization of Path (VoP)</strong>, which explicitly grounds the agent's internal reasoning by probing an explicit cognitive map from the MLLM, substantially enhancing navigation success.
+  </p>
+</section>
 
-  <!-- The Challenge Section -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">The Challenge</h2>
-      
-      <div class="box" style="background: rgba(37, 99, 235, 0.05); border: 1px solid rgba(37, 99, 235, 0.2);">
-        <p class="has-text-justified">
-          <strong style="color: #2563eb;">Sparsely Grounded Long-Range Navigation:</strong> The agent must navigate without any landmark annotations or explicit city navigation instructions, relying exclusively on images observed at each intersection. This task requires agents to leverage their intrinsic world knowledge to facilitate spatial understanding, accurate self-positioning, and sequential decision-making to reach the goal.
-        </p>
-      </div>
+<hr>
 
-      <div class="columns is-centered" style="margin-top: 2rem;">
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #2563eb;">
-              <i class="fas fa-brain fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Knowledge-Intensive Reasoning</h3>
-            <p class="has-text-justified">
-              Agents must retrieve relevant knowledge, reason about spatial relationships, plan actions, execute them, and revise plans based on new visual evidence—all without external guidance.
-            </p>
-          </div>
-        </div>
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #2563eb;">
-              <i class="fas fa-route fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Long-Range Navigation</h3>
-            <p class="has-text-justified">
-              Routes span approximately 2km with 50+ decision points, requiring sustained reasoning over extended sequences—far beyond existing benchmarks limited to ~350m.
-            </p>
-          </div>
-        </div>
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #2563eb;">
-              <i class="fas fa-globe fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Global Diversity</h3>
-            <p class="has-text-justified">
-              Four cities—New York, Tokyo, Vienna, São Paulo—test adaptation to diverse languages, signage systems, street layouts, and architectural styles.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="method" class="section">
+  <h2>Method: Verbalization of Path</h2>
+  <figure class="fig">
+    <img src="static/images/verbalization-of-path-overview.png" width="2400" height="1244" loading="lazy" decoding="async"
+         alt="Verbalization of Path overview: the MLLM agent receives only Street View images at each intersection and the destination, One World Trade Center, with no map, GPS, landmark annotation, navigation instruction, tool, or internet access. It verbalizes its route as a sequence of streets, shown next to the overall trajectory on a map of Lower Manhattan.">
+    <figcaption>
+      Verbalization of Path (VoP) elicits city-scale cognitive maps from MLLMs for city navigation in the wild.
+      The agent sees only the images at each intersection and the destination. Red boxes on the New York map mark
+      the streets and places the MLLM names while verbalizing its path.
+    </figcaption>
+  </figure>
+  <figure class="fig">
+    <img src="static/images/agentnav-state-transition.png" width="2400" height="1059" loading="lazy" decoding="async"
+         alt="One AgentNav state transition in Manhattan: visual perception, the VoP prompt, and memory feed the agent, which states the destination address, estimates its current location at Broadway and Canal Street, plans a route, chooses Link 3 (south), and updates its memory and decision history.">
+    <figcaption>
+      One state transition, from <em>S</em> (yellow dot) to <em>S</em>+1. At each state the agent perceives visual cues,
+      refers to its memory, and uses Verbalization of Path to update its decision and navigation strategy.
+      Green marks the start; purple marks the destination (One World Trade Center).
+    </figcaption>
+  </figure>
+</section>
 
-  <!-- Navigation Demos Section -->
-  <section class="section hero is-light">
-    <div class="container" style="max-width: 95%;">
-      <h2 class="title is-3 has-text-centered">Navigation Demos</h2>
-      <p class="subtitle has-text-centered" style="margin-bottom: 2rem;">
-        Watch AgentNav successfully navigate to iconic landmarks using only visual observations and internal reasoning from GPT-5.
-      </p>
-      <div id="demoCarousel" style="max-width: 100%;"></div>
-    </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/splidejs/3.6.12/js/splide.min.js"></script>
-  </section>
+<hr>
 
-  <!-- Method Section -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">AgentNav: Verbalization of Path</h2>
-      
-      <div class="content has-text-justified" style="margin-bottom: 2rem;">
-        <p>
-          We propose <strong>Verbalization of Path (VoP)</strong>, a mechanism designed to explicitly extract and leverage the latent world knowledge internalized by MLLMs. By prompting agents to verbalize navigation paths, VoP substantially enhances the performance of MLLM-based agents on long-range navigation tasks.
-        </p>
-      </div>
+<section id="citynav" class="section">
+  <h2>CityNav benchmark</h2>
+  <p>
+    400 navigation tasks across New York, Tokyo, Vienna, and São Paulo. Routes average about 2 km and 50+ decisions.
+    <a href="https://forms.gle/8HxXGhsdwBtw9mN37" target="_blank" rel="noopener">Request dataset access</a>.
+  </p>
+  <figure class="fig fig-narrow">
+    <img class="plain" src="static/images/citynav-vienna-routes.png" width="1600" height="1112" loading="lazy" decoding="async"
+         alt="Map of Vienna showing CityNav routes as colored paths, with black dots at starting points and red markers at destinations.">
+    <figcaption>CityNav routes in Vienna. Black dots mark starting points; red markers mark destinations.</figcaption>
+  </figure>
+<div class="table-wrap">
+  <table class="res-table">
+    <caption><strong>Table 1.</strong> The four CityNav cities, with route distance and number of decision points.</caption>
+    <thead><tr><th scope="col">City</th><th scope="col" class="l">Region</th><th scope="col" class="l">Characteristics</th><th scope="col">Distance (km)</th><th scope="col">Decision points</th></tr></thead>
+    <tbody>
+      <tr><td><strong>New York</strong></td><td class="l">USA</td><td class="l">Grid-based, well-spaced, rich street signs</td><td>1.8</td><td>44</td></tr>
+      <tr><td><strong>São Paulo</strong></td><td class="l">Brazil</td><td class="l">Non-block structure, Portuguese language</td><td>2.0</td><td>55</td></tr>
+      <tr><td><strong>Tokyo</strong></td><td class="l">Japan</td><td class="l">Short sightlines, narrow alleys, Japanese language</td><td>1.9</td><td>80</td></tr>
+      <tr><td><strong>Vienna</strong></td><td class="l">Austria</td><td class="l">Road blocks from rails, German language</td><td>2.1</td><td>60</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
 
-      <div class="columns is-centered">
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #2563eb;">
-              <i class="fas fa-map-marker-alt fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Destination Grounding</h3>
-            <p class="has-text-justified">
-              "Write the exact location of the destination" — explicitly defines the navigation goal, anchoring the agent's decision-making to a clear terminal state.
-            </p>
-          </div>
-        </div>
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #2563eb;">
-              <i class="fas fa-crosshairs fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Self-Positioning</h3>
-            <p class="has-text-justified">
-              "Write the current estimated exact location" — compels the agent to continuously estimate and update its position, serving as a precise initial condition.
-            </p>
-          </div>
-        </div>
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #2563eb;">
-              <i class="fas fa-directions fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Path Verbalization</h3>
-            <p class="has-text-justified">
-              "Write walking directions from current position to destination" — leverages the agent's world knowledge to generate actionable spatial instructions.
-            </p>
-          </div>
-        </div>
-      </div>
+<hr>
 
-      <h3 class="title is-4 has-text-centered" style="margin-top: 3rem;">Memory Architecture</h3>
-      <div class="columns is-centered">
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #059669;">
-              <i class="fas fa-memory fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Markovian Memory</h3>
-            <p class="has-text-justified">
-              Agent produces memory state at each step, transforming the POMDP into a Markovian process. Eliminates need for full episodic memory, reducing computational costs ~100×.
-            </p>
-          </div>
-        </div>
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #059669;">
-              <i class="fas fa-history fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Decision History</h3>
-            <p class="has-text-justified">
-              Maintains structured record of actions chosen at each intersection. Enables reasoning about prior choices, route corrections, and avoiding repeated loops.
-            </p>
-          </div>
-        </div>
-        <div class="column is-one-third">
-          <div class="box has-text-centered" style="height: 100%;">
-            <span class="icon is-large" style="color: #059669;">
-              <i class="fas fa-redo fa-2x"></i>
-            </span>
-            <h3 class="title is-5" style="margin-top: 1rem;">Previous Visit Tracking</h3>
-            <p class="has-text-justified">
-              Tracks visit counts for each node. As revisits increase, agent is discouraged from repeating actions—promoting exploration and preventing cyclic behavior.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="examples" class="section">
+  <h2>Example paths</h2>
+  <div class="city-grid">
+    <figure>
+      <a href="static/images/citynav-path-new-york-times-square.png" target="_blank" rel="noopener"><img src="static/images/citynav-path-new-york-times-square.png" width="1080" height="1080" loading="lazy" decoding="async"
+           alt="AgentNav navigation path in New York on a street map, from the green start marker to the purple destination area at Times Square."></a>
+      <figcaption>New York &rarr; Times Square</figcaption>
+    </figure>
+    <figure>
+      <a href="static/images/citynav-path-tokyo-akihabara.png" target="_blank" rel="noopener"><img src="static/images/citynav-path-tokyo-akihabara.png" width="1080" height="1080" loading="lazy" decoding="async"
+           alt="AgentNav navigation path in Tokyo on a street map, from the green start marker to the purple destination area at Akihabara."></a>
+      <figcaption>Tokyo &rarr; Akihabara</figcaption>
+    </figure>
+    <figure>
+      <a href="static/images/citynav-path-vienna-belvedere-palace.png" target="_blank" rel="noopener"><img src="static/images/citynav-path-vienna-belvedere-palace.png" width="1080" height="1080" loading="lazy" decoding="async"
+           alt="AgentNav navigation path in Vienna on a street map, from the green start marker to the purple destination area at Belvedere Palace."></a>
+      <figcaption>Vienna &rarr; Belvedere Palace</figcaption>
+    </figure>
+    <figure>
+      <a href="static/images/citynav-path-sao-paulo-ponte-estaiada.png" target="_blank" rel="noopener"><img src="static/images/citynav-path-sao-paulo-ponte-estaiada.png" width="1080" height="1080" loading="lazy" decoding="async"
+           alt="AgentNav navigation path in São Paulo on a street map, from the green start marker to the purple destination area at Ponte Estaiada."></a>
+      <figcaption>São Paulo &rarr; Ponte Estaiada</figcaption>
+    </figure>
+  </div>
+  <p class="caption city-cap">Sample navigation paths. Green markers indicate starting locations and purple polygons mark destination areas.</p>
+</section>
 
-  <!-- Dataset Section -->
-  <section class="section hero is-light">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered" id="citynav">CityNav Dataset</h2>
-      
-      <div class="columns is-centered" style="margin-bottom: 2rem;">
-        <div class="column is-3">
-          <div class="box has-text-centered">
-            <p class="title is-2" style="color: #2563eb;">4</p>
-            <p class="subtitle is-6">Global Cities</p>
-          </div>
-        </div>
-        <div class="column is-3">
-          <div class="box has-text-centered">
-            <p class="title is-2" style="color: #2563eb;">~2km</p>
-            <p class="subtitle is-6">Avg. Path Length</p>
-          </div>
-        </div>
-        <div class="column is-3">
-          <div class="box has-text-centered">
-            <p class="title is-2" style="color: #2563eb;">50+</p>
-            <p class="subtitle is-6">Decision Points</p>
-          </div>
-        </div>
-        <div class="column is-3">
-          <div class="box has-text-centered">
-            <p class="title is-2" style="color: #2563eb;">400</p>
-            <p class="subtitle is-6">Navigation Tasks</p>
-          </div>
-        </div>
-      </div>
+<hr>
 
-      <div class="box">
-        <table class="table is-fullwidth is-hoverable">
-          <thead>
-            <tr>
-              <th>City</th>
-              <th>Region</th>
-              <th>Characteristics</th>
-              <th class="has-text-centered">Distance (km)</th>
-              <th class="has-text-centered">Decision Points</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>New York</strong></td>
-              <td>USA</td>
-              <td>Grid-based, well-spaced, rich street signs</td>
-              <td class="has-text-centered">1.8</td>
-              <td class="has-text-centered">44</td>
-            </tr>
-            <tr>
-              <td><strong>São Paulo</strong></td>
-              <td>Brazil</td>
-              <td>Non-block structure, Portuguese language</td>
-              <td class="has-text-centered">2.0</td>
-              <td class="has-text-centered">55</td>
-            </tr>
-            <tr>
-              <td><strong>Tokyo</strong></td>
-              <td>Japan</td>
-              <td>Short sightlines, narrow alleys, Japanese language</td>
-              <td class="has-text-centered">1.9</td>
-              <td class="has-text-centered">80</td>
-            </tr>
-            <tr>
-              <td><strong>Vienna</strong></td>
-              <td>Austria</td>
-              <td>Road blocks from rails, German language</td>
-              <td class="has-text-centered">2.1</td>
-              <td class="has-text-centered">60</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
+<section id="results" class="section">
+  <h2>Results</h2>
+  <p>
+    With Verbalization of Path, GPT-5 reaches 94% navigation success in New York (base model: 54%), 56% in
+    Vienna (11%), 30% in Tokyo (10%), and 29% in São Paulo (7%). GPT-4o rises from 13% to 88% success in New York.
+  </p>
 
-  <!-- Results Section -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Experimental Results</h2>
-      
-      <!-- Main Results Table -->
-      <h3 class="title is-5" style="margin-top: 2rem;">AgentNav vs Base MLLM Performance</h3>
-      <div class="box" style="overflow-x: auto;">
-        <table class="table is-fullwidth is-hoverable is-narrow">
-          <thead>
-            <tr>
-              <th rowspan="2">MLLM</th>
-              <th rowspan="2">Config</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">New York</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">Tokyo</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">Vienna</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">São Paulo</th>
-            </tr>
-            <tr>
-              <th class="has-text-centered">Succ.</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.</th>
-              <th class="has-text-centered">Succ.</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.</th>
-              <th class="has-text-centered">Succ.</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.</th>
-              <th class="has-text-centered">Succ.</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td rowspan="2"><strong>GPT-4o</strong></td>
-              <td>AgentNav</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">88</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.539</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">72.9</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">14</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.099</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">40.9</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">26</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.170</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">46.3</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">20</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.06</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">43.5</td>
-            </tr>
-            <tr>
-              <td>Base</td>
-              <td class="has-text-centered">13</td>
-              <td class="has-text-centered">0.064</td>
-              <td class="has-text-centered">39.0</td>
-              <td class="has-text-centered">4</td>
-              <td class="has-text-centered">0.046</td>
-              <td class="has-text-centered">36.8</td>
-              <td class="has-text-centered">4</td>
-              <td class="has-text-centered">0.031</td>
-              <td class="has-text-centered">35.7</td>
-              <td class="has-text-centered">3</td>
-              <td class="has-text-centered">0.040</td>
-              <td class="has-text-centered">34.7</td>
-            </tr>
-            <tr>
-              <td rowspan="2"><strong>GPT-5</strong></td>
-              <td>AgentNav</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">94</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.711</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">83.0</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">30</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.163</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">55.0</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">56</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.226</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">54.8</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">29</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.126</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">49.0</td>
-            </tr>
-            <tr>
-              <td>Base</td>
-              <td class="has-text-centered">54</td>
-              <td class="has-text-centered">0.375</td>
-              <td class="has-text-centered">56.0</td>
-              <td class="has-text-centered">10</td>
-              <td class="has-text-centered">0.088</td>
-              <td class="has-text-centered">41.2</td>
-              <td class="has-text-centered">11</td>
-              <td class="has-text-centered">0.092</td>
-              <td class="has-text-centered">40.7</td>
-              <td class="has-text-centered">7</td>
-              <td class="has-text-centered">0.051</td>
-              <td class="has-text-centered">37.0</td>
-            </tr>
-            <tr>
-              <td rowspan="2"><strong>GPT-4.1</strong></td>
-              <td>AgentNav</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">92</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.557</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">75.3</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">17</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.101</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">43.7</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">32</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.182</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">50.0</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">22</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.080</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">44.1</td>
-            </tr>
-            <tr>
-              <td>Base</td>
-              <td class="has-text-centered">15</td>
-              <td class="has-text-centered">0.097</td>
-              <td class="has-text-centered">42.3</td>
-              <td class="has-text-centered">5</td>
-              <td class="has-text-centered">0.044</td>
-              <td class="has-text-centered">38.8</td>
-              <td class="has-text-centered">2</td>
-              <td class="has-text-centered">0.037</td>
-              <td class="has-text-centered">34.7</td>
-              <td class="has-text-centered">5</td>
-              <td class="has-text-centered">0.049</td>
-              <td class="has-text-centered">35.5</td>
-            </tr>
-            <tr>
-              <td rowspan="2"><strong>Gemini 2.5</strong></td>
-              <td>AgentNav</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">73</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.471</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">74.8</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">17</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.066</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">46.9</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">17</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.137</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">46.4</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">12</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.085</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">43.7</td>
-            </tr>
-            <tr>
-              <td>Base</td>
-              <td class="has-text-centered">12</td>
-              <td class="has-text-centered">0.060</td>
-              <td class="has-text-centered">41.6</td>
-              <td class="has-text-centered">8</td>
-              <td class="has-text-centered">0.049</td>
-              <td class="has-text-centered">40.0</td>
-              <td class="has-text-centered">1</td>
-              <td class="has-text-centered">0.010</td>
-              <td class="has-text-centered">29.3</td>
-              <td class="has-text-centered">5</td>
-              <td class="has-text-centered">0.049</td>
-              <td class="has-text-centered">35.8</td>
-            </tr>
-            <tr>
-              <td rowspan="2"><strong>Qwen 2.5 VL</strong></td>
-              <td>AgentNav</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">32</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.153</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">56.4</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">12</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.094</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">40.0</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">12</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.119</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">44.9</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">9</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.059</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">37.8</td>
-            </tr>
-            <tr>
-              <td>Base</td>
-              <td class="has-text-centered">7</td>
-              <td class="has-text-centered">0.089</td>
-              <td class="has-text-centered">35.1</td>
-              <td class="has-text-centered">2</td>
-              <td class="has-text-centered">0.023</td>
-              <td class="has-text-centered">30.0</td>
-              <td class="has-text-centered">0</td>
-              <td class="has-text-centered">0.0</td>
-              <td class="has-text-centered">26.1</td>
-              <td class="has-text-centered">2</td>
-              <td class="has-text-centered">0.011</td>
-              <td class="has-text-centered">29.9</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+  <h3 class="res-h">AgentNav vs. base MLLMs</h3>
+<div class="table-wrap">
+  <table class="res-table res-table-compact">
+    <caption><strong>Table 2.</strong> Success rate (Succ., %), success weighted by path length (SPL), and decision accuracy (D.A., %) for five MLLMs, each run as a base agent and with AgentNav.</caption>
+    <thead>
+      <tr><th scope="col" rowspan="2">MLLM</th><th scope="col" rowspan="2">Config</th><th scope="colgroup" colspan="3" class="grp">New York</th><th scope="colgroup" colspan="3" class="grp">Tokyo</th><th scope="colgroup" colspan="3" class="grp">Vienna</th><th scope="colgroup" colspan="3" class="grp">São Paulo</th></tr>
+      <tr><th scope="col">Succ.</th><th scope="col">SPL</th><th scope="col">D.A.</th><th scope="col">Succ.</th><th scope="col">SPL</th><th scope="col">D.A.</th><th scope="col">Succ.</th><th scope="col">SPL</th><th scope="col">D.A.</th><th scope="col">Succ.</th><th scope="col">SPL</th><th scope="col">D.A.</th></tr>
+    </thead>
+    <tbody>
+      <tr class="ours"><td class="model" rowspan="2">GPT-4o</td><td class="l"><strong>AgentNav</strong></td><td>88</td><td>0.539</td><td>72.9</td><td>14</td><td>0.099</td><td>40.9</td><td>26</td><td>0.170</td><td>46.3</td><td>20</td><td>0.06</td><td>43.5</td></tr>
+      <tr><td>Base</td><td>13</td><td>0.064</td><td>39.0</td><td>4</td><td>0.046</td><td>36.8</td><td>4</td><td>0.031</td><td>35.7</td><td>3</td><td>0.040</td><td>34.7</td></tr>
+      <tr class="ours"><td class="model" rowspan="2">GPT-5</td><td class="l"><strong>AgentNav</strong></td><td>94</td><td>0.711</td><td>83.0</td><td>30</td><td>0.163</td><td>55.0</td><td>56</td><td>0.226</td><td>54.8</td><td>29</td><td>0.126</td><td>49.0</td></tr>
+      <tr><td>Base</td><td>54</td><td>0.375</td><td>56.0</td><td>10</td><td>0.088</td><td>41.2</td><td>11</td><td>0.092</td><td>40.7</td><td>7</td><td>0.051</td><td>37.0</td></tr>
+      <tr class="ours"><td class="model" rowspan="2">GPT-4.1</td><td class="l"><strong>AgentNav</strong></td><td>92</td><td>0.557</td><td>75.3</td><td>17</td><td>0.101</td><td>43.7</td><td>32</td><td>0.182</td><td>50.0</td><td>22</td><td>0.080</td><td>44.1</td></tr>
+      <tr><td>Base</td><td>15</td><td>0.097</td><td>42.3</td><td>5</td><td>0.044</td><td>38.8</td><td>2</td><td>0.037</td><td>34.7</td><td>5</td><td>0.049</td><td>35.5</td></tr>
+      <tr class="ours"><td class="model" rowspan="2">Gemini 2.5</td><td class="l"><strong>AgentNav</strong></td><td>73</td><td>0.471</td><td>74.8</td><td>17</td><td>0.066</td><td>46.9</td><td>17</td><td>0.137</td><td>46.4</td><td>12</td><td>0.085</td><td>43.7</td></tr>
+      <tr><td>Base</td><td>12</td><td>0.060</td><td>41.6</td><td>8</td><td>0.049</td><td>40.0</td><td>1</td><td>0.010</td><td>29.3</td><td>5</td><td>0.049</td><td>35.8</td></tr>
+      <tr class="ours"><td class="model" rowspan="2">Qwen 2.5 VL</td><td class="l"><strong>AgentNav</strong></td><td>32</td><td>0.153</td><td>56.4</td><td>12</td><td>0.094</td><td>40.0</td><td>12</td><td>0.119</td><td>44.9</td><td>9</td><td>0.059</td><td>37.8</td></tr>
+      <tr><td>Base</td><td>7</td><td>0.089</td><td>35.1</td><td>2</td><td>0.023</td><td>30.0</td><td>0</td><td>0.0</td><td>26.1</td><td>2</td><td>0.011</td><td>29.9</td></tr>
+    </tbody>
+  </table>
+</div>
 
-      <!-- Baseline Comparison Table -->
-      <h3 class="title is-5" style="margin-top: 3rem;">Comparison with Reasoning Baselines (GPT-4.1)</h3>
-      <div class="box" style="overflow-x: auto;">
-        <table class="table is-fullwidth is-hoverable is-narrow">
-          <thead>
-            <tr>
-              <th rowspan="2">Method</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">New York</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">Tokyo</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">Vienna</th>
-              <th colspan="3" class="has-text-centered" style="color: #2563eb;">São Paulo</th>
-            </tr>
-            <tr>
-              <th class="has-text-centered">Succ.%</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.%</th>
-              <th class="has-text-centered">Succ.%</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.%</th>
-              <th class="has-text-centered">Succ.%</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.%</th>
-              <th class="has-text-centered">Succ.%</th>
-              <th class="has-text-centered">SPL</th>
-              <th class="has-text-centered">D.A.%</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>GPT-4.1</strong></td>
-              <td class="has-text-centered">15</td>
-              <td class="has-text-centered">0.097</td>
-              <td class="has-text-centered">42.3</td>
-              <td class="has-text-centered">5</td>
-              <td class="has-text-centered">0.044</td>
-              <td class="has-text-centered">38.8</td>
-              <td class="has-text-centered">2</td>
-              <td class="has-text-centered">0.037</td>
-              <td class="has-text-centered">34.7</td>
-              <td class="has-text-centered">5</td>
-              <td class="has-text-centered">0.049</td>
-              <td class="has-text-centered">35.5</td>
-            </tr>
-            <tr>
-              <td><strong>Chain-of-Thought</strong></td>
-              <td class="has-text-centered">21</td>
-              <td class="has-text-centered">0.173</td>
-              <td class="has-text-centered">44.6</td>
-              <td class="has-text-centered">9</td>
-              <td class="has-text-centered">0.077</td>
-              <td class="has-text-centered">41.1</td>
-              <td class="has-text-centered">4</td>
-              <td class="has-text-centered">0.039</td>
-              <td class="has-text-centered">34.9</td>
-              <td class="has-text-centered">7</td>
-              <td class="has-text-centered">0.055</td>
-              <td class="has-text-centered">37.9</td>
-            </tr>
-            <tr>
-              <td><strong>Self Reflection (4.1)</strong></td>
-              <td class="has-text-centered">16</td>
-              <td class="has-text-centered">0.112</td>
-              <td class="has-text-centered">42.9</td>
-              <td class="has-text-centered">4</td>
-              <td class="has-text-centered">0.040</td>
-              <td class="has-text-centered">36.2</td>
-              <td class="has-text-centered">3</td>
-              <td class="has-text-centered">0.042</td>
-              <td class="has-text-centered">36.3</td>
-              <td class="has-text-centered">12</td>
-              <td class="has-text-centered">0.052</td>
-              <td class="has-text-centered">42.0</td>
-            </tr>
-            <tr>
-              <td><strong>Self Reflection (GPT-5)</strong></td>
-              <td class="has-text-centered">22</td>
-              <td class="has-text-centered">0.168</td>
-              <td class="has-text-centered">48.1</td>
-              <td class="has-text-centered">8</td>
-              <td class="has-text-centered">0.079</td>
-              <td class="has-text-centered">41.5</td>
-              <td class="has-text-centered">5</td>
-              <td class="has-text-centered">0.045</td>
-              <td class="has-text-centered">37.8</td>
-              <td class="has-text-centered">13</td>
-              <td class="has-text-centered">0.050</td>
-              <td class="has-text-centered">41.6</td>
-            </tr>
-            <tr style="background: rgba(37, 99, 235, 0.05);">
-              <td><strong>AgentNav (Ours)</strong></td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">92</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.557</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">75.3</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">17</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.101</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">43.7</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">32</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.182</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">50.0</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">22</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.080</td>
-              <td class="has-text-centered" style="color: #059669; font-weight: bold;">44.1</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+  <h3 class="res-h">Comparison with reasoning baselines</h3>
+<div class="table-wrap">
+  <table class="res-table res-table-compact">
+    <caption><strong>Table 3.</strong> AgentNav against reasoning baselines, all with GPT-4.1 unless noted.</caption>
+    <thead>
+      <tr><th scope="col" rowspan="2">Method</th><th scope="colgroup" colspan="3" class="grp">New York</th><th scope="colgroup" colspan="3" class="grp">Tokyo</th><th scope="colgroup" colspan="3" class="grp">Vienna</th><th scope="colgroup" colspan="3" class="grp">São Paulo</th></tr>
+      <tr><th scope="col">Succ.%</th><th scope="col">SPL</th><th scope="col">D.A.%</th><th scope="col">Succ.%</th><th scope="col">SPL</th><th scope="col">D.A.%</th><th scope="col">Succ.%</th><th scope="col">SPL</th><th scope="col">D.A.%</th><th scope="col">Succ.%</th><th scope="col">SPL</th><th scope="col">D.A.%</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>GPT-4.1</td><td>15</td><td>0.097</td><td>42.3</td><td>5</td><td>0.044</td><td>38.8</td><td>2</td><td>0.037</td><td>34.7</td><td>5</td><td>0.049</td><td>35.5</td></tr>
+      <tr><td>Chain-of-Thought</td><td>21</td><td>0.173</td><td>44.6</td><td>9</td><td>0.077</td><td>41.1</td><td>4</td><td>0.039</td><td>34.9</td><td>7</td><td>0.055</td><td>37.9</td></tr>
+      <tr><td>Self Reflection (4.1)</td><td>16</td><td>0.112</td><td>42.9</td><td>4</td><td>0.040</td><td>36.2</td><td>3</td><td>0.042</td><td>36.3</td><td>12</td><td>0.052</td><td>42.0</td></tr>
+      <tr><td>Self Reflection (GPT-5)</td><td>22</td><td>0.168</td><td>48.1</td><td>8</td><td>0.079</td><td>41.5</td><td>5</td><td>0.045</td><td>37.8</td><td>13</td><td>0.050</td><td>41.6</td></tr>
+      <tr class="ours"><td><strong>AgentNav (Ours)</strong></td><td>92</td><td>0.557</td><td>75.3</td><td>17</td><td>0.101</td><td>43.7</td><td>32</td><td>0.182</td><td>50.0</td><td>22</td><td>0.080</td><td>44.1</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
 
-      <!-- Ablation Table -->
-      <h3 class="title is-5" style="margin-top: 3rem;">Ablation Study (New York, GPT-4.1)</h3>
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="box">
-            <table class="table is-fullwidth is-hoverable">
-              <thead>
-                <tr>
-                  <th>Method</th>
-                  <th class="has-text-centered">Success (%)</th>
-                  <th class="has-text-centered">SPL</th>
-                  <th class="has-text-centered">D.A. (%)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><strong>GPT-4.1 (Base)</strong></td>
-                  <td class="has-text-centered">15</td>
-                  <td class="has-text-centered">0.097</td>
-                  <td class="has-text-centered">42.3</td>
-                </tr>
-                <tr>
-                  <td><strong>+ Markovian Memory</strong></td>
-                  <td class="has-text-centered">23</td>
-                  <td class="has-text-centered">0.162</td>
-                  <td class="has-text-centered">47.2</td>
-                </tr>
-                <tr>
-                  <td><strong>+ Decision History</strong></td>
-                  <td class="has-text-centered">29</td>
-                  <td class="has-text-centered">0.228</td>
-                  <td class="has-text-centered">55.6</td>
-                </tr>
-                <tr>
-                  <td><strong>+ Previous Visit</strong></td>
-                  <td class="has-text-centered">35</td>
-                  <td class="has-text-centered">0.298</td>
-                  <td class="has-text-centered">56.7</td>
-                </tr>
-                <tr>
-                  <td><strong>+ Partial Verbalization</strong></td>
-                  <td class="has-text-centered">66</td>
-                  <td class="has-text-centered">0.469</td>
-                  <td class="has-text-centered">63.5</td>
-                </tr>
-                <tr style="background: rgba(37, 99, 235, 0.05);">
-                  <td><strong>AgentNav (Full)</strong></td>
-                  <td class="has-text-centered" style="color: #059669; font-weight: bold;">92</td>
-                  <td class="has-text-centered" style="color: #059669; font-weight: bold;">0.557</td>
-                  <td class="has-text-centered" style="color: #059669; font-weight: bold;">75.3</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<hr>
 
-  <!-- BibTeX Section -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{dalal-etal-2026-mllms,
+<section id="BibTeX" class="section">
+  <h2>BibTeX</h2>
+<pre class="bib"><code>@inproceedings{dalal-etal-2026-mllms,
     title = "Can {MLLM}s Find Their Way in a City? Exploring Emergent Navigation from Web-Scale Knowledge",
     author = "Dalal, Dwip  and
       Mishra, Utkarsh  and
@@ -1062,47 +703,13 @@
     doi = "10.18653/v1/2026.eacl-long.387",
     pages = "8279--8303"
 }</code></pre>
-    </div>
-  </section>
+  <p class="cite-links">Download: <a href="citation.bib">BibTeX</a> &middot; <a href="citation.ris">RIS</a></p>
+</section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="columns is-centered">
-        <div class="column is-8">
-          <div class="content">
-            <p>
-              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-              You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
+<footer class="foot">
+  <p>AgentNav &middot; EACL 2026</p>
+</footer>
 
+<script src="static/script.js"></script>
 </body>
 </html>
-
-<style>
-  video, img {
-    width: 100%;
-    border-radius: 8px;
-  }
-  
-  .container {
-    max-width: 80%;
-    margin: auto;
-  }
-  
-  p {
-    line-height: 1.6;
-    margin-bottom: 1.5em;
-    text-align: justify;
-  }
-  
-  strong {
-    font-weight: bold;
-    color: #3600a2;
-  }
-</style>

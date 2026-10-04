@@ -84,7 +84,7 @@ assert len(urls) == len(set(urls))
 assert canonical in urls and pdf_url in urls
 
 bib = (root / 'AgentNav/citation.bib').read_text().strip()
-inline = unescape(re.search(r'<pre><code>(@inproceedings\{.*?)</code></pre>', source, re.S).group(1)).strip()
+inline = unescape(re.search(r'<pre[^>]*><code>(@inproceedings\{.*?)</code></pre>', source, re.S).group(1)).strip()
 assert bib == inline, 'Downloadable and displayed BibTeX must agree.'
 assert doi in bib and '8279--8303' in bib
 ris = (root / 'AgentNav/citation.ris').read_text()
