@@ -213,9 +213,13 @@
     .conference{font-size:20px;font-weight:500;margin-bottom:40px;}
 
     /* ---------- BUTTONS ---------- */
-    .button-row{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-bottom:80px;}
+    .button-row{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-bottom:50px;}
     .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;background:#2d2d2d;color:#fff;border:none;border-radius:30px;text-decoration:none;font-size:16px;font-weight:500;transition:.2s;cursor:pointer;}
     .btn:hover{background:#1a1a1a;transform:translateY(-1px);}
+
+    /* ---------- TEASER VIDEO ---------- */
+    .teaser-section{margin:0 0 80px;}
+    .teaser-section video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#000;border-radius:var(--rad);box-shadow:var(--shadow);}
 
     /* ---------- ANIMATION VIDEO ---------- */
     .animation-section{text-align:center;margin:60px 0 80px 0;}
@@ -270,6 +274,9 @@
       /* Buttons: stay in a row, compact */
       .button-row{gap:8px;margin-bottom:40px;}
       .btn{padding:8px 14px;font-size:12px;gap:5px;border-radius:20px;}
+
+      /* Teaser video */
+      .teaser-section{margin:0 0 40px;}
 
       /* Animation video */
       .animation-section{margin:30px 0 40px 0;}
@@ -372,6 +379,13 @@
     <!-- CHANGED: turn BibTeX into a modal-triggering button -->
     <button id="open-bibtex" class="btn" type="button" aria-haspopup="dialog" aria-controls="bibtex-modal">📚 BibTeX</button>
   </div>
+
+  <!-- ---------- TEASER VIDEO ---------- -->
+  <section class="teaser-section" id="teaser">
+    <video controls loop muted playsinline preload="none" width="1280" height="720" poster="posters/teaser.jpg" aria-label="AttWarp teaser: how attention-guided image warping helps a vision-language model answer a question it first got wrong" data-lazy-play>
+      <source src="teaser.mp4" type="video/mp4">
+    </video>
+  </section>
 
   <!-- ---------- ABSTRACT ---------- -->
   <section class="abstract">
