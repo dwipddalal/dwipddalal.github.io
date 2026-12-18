@@ -864,10 +864,9 @@
           </div>
         </td>
         <td style="padding:2.5%;width:60%;vertical-align:top">
-          <div style="text-wrap:balance;">
-            <img loading="lazy" decoding="async" src="images/new.png" alt="NEW" style="width:40px;vertical-align:middle;margin-right:4px;">
-            <h3 style="display:inline;">Improving Generalist Policies via Contrastive Flow at Test-Time</h3>
-          </div>
+          <img loading="lazy" decoding="async" src="images/new.png" alt="NEW" style="width:40px;vertical-align:middle;margin-right:4px;">
+          <h3 style="display:inline;">Improving Generalist Policies via Contrastive Flow <span style="white-space:nowrap;">at Test-Time</span></h3>
+          <br>
           <strong>Dwip Dalal*,</strong> Chahit Jain*, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik&dagger;, Unnat Jain&dagger;
           <br>
           <div style="height: 0.5em;"></div>
@@ -905,7 +904,11 @@
 
       <tr id="repairable-uncertainty">
         <td style="padding:2.5%;width:40%;vertical-align:top;min-width:120px">
-          <div style="width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;border:1px dashed #bbb;border-radius:6px;background:#f5f5f5;color:#666;font-size:1.3em;font-weight:bold;">Coming soon!</div>
+          <a href="images/repairable-uncertainty.png" aria-label="View the full-size Repairable Uncertainty diagram">
+            <img loading="lazy" decoding="async" src="images/repairable-uncertainty.png" width="2394" height="1170"
+              style="display:block;width:100%;height:auto;cursor:zoom-in;"
+              alt="Repairable Uncertainty uses temporal attention and answer uncertainty to resample video frames and reveal the text on a sign.">
+          </a>
         </td>
         <td style="padding:2.5%;width:60%;vertical-align:top">
           <img loading="lazy" decoding="async" src="images/new.png" alt="NEW" style="width:40px;vertical-align:middle;margin-right:4px;">
@@ -1212,6 +1215,10 @@
     // Load and start each video only when it scrolls into view; pause loops when off-screen
     (function () {
       var vids = document.querySelectorAll('video[data-lazy-play]');
+      document.querySelectorAll('.contrastflow-demos video').forEach(function (v) {
+        v.defaultPlaybackRate = 2;
+        v.playbackRate = 2;
+      });
       function play(v) { var p = v.play(); if (p) p.catch(function () {}); }
       if (!('IntersectionObserver' in window)) { vids.forEach(play); return; }
       var io = new IntersectionObserver(function (entries) {
