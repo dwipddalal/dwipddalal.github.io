@@ -336,6 +336,28 @@
       margin: 0 auto 0.5em;
     }
 
+    .contrastflow-demos {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px;
+    }
+
+    .contrastflow-demos video {
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: 4px;
+    }
+
+    @media screen and (max-width: 550px) {
+      .contrastflow-demos {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .contrastflow-demos video + video {
+        display: none;
+      }
+    }
+
     /* ===== Mobile responsive ===== */
     @media screen and (max-width: 768px) {
       /* Zoomed-out compact feel — keep desktop layout, just scale down */
@@ -830,6 +852,33 @@
     <table
       style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 
+      <tr id="contrastflow">
+        <td style="padding:2.5%;width:40%;vertical-align:top;min-width:120px">
+          <div class="contrastflow-demos">
+            <video loop muted playsinline preload="none" poster="images/opt/posters/contrastflow-cable.jpg" data-lazy-play aria-label="ContrastFlow robot inserting a cable">
+              <source src="images/opt/contrastflow-cable.mp4" type="video/mp4">
+            </video>
+            <video loop muted playsinline preload="none" poster="images/opt/posters/contrastflow-titration.jpg" data-lazy-play aria-label="ContrastFlow robot performing titration">
+              <source src="images/opt/contrastflow-titration.mp4" type="video/mp4">
+            </video>
+          </div>
+        </td>
+        <td style="padding:2.5%;width:60%;vertical-align:top">
+          <div style="text-wrap:balance;">
+            <img loading="lazy" decoding="async" src="images/new.png" alt="NEW" style="width:40px;vertical-align:middle;margin-right:4px;">
+            <h3 style="display:inline;">Improving Generalist Policies via Contrastive Flow at Test-Time</h3>
+          </div>
+          <strong>Dwip Dalal*,</strong> Chahit Jain*, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik&dagger;, Unnat Jain&dagger;
+          <br>
+          <div style="height: 0.5em;"></div>
+          <strong><em>Under Review</em></strong>
+          <br>
+          <a href="https://arxiv.org/pdf/2612.27445">Paper</a> |
+          <a href="https://contrastflow.github.io/">Project Page</a>
+          <br>
+        </td>
+      </tr>
+
       <tr>
         <td style="padding:2.5%;width:40%;vertical-align:top;min-width:120px">
           <video loop muted playsinline style="width:auto; height:auto; max-width:100%;" preload="none" poster="images/opt/posters/AnchorAlign_Thumb-700.jpg" data-lazy-play>
@@ -877,7 +926,6 @@
           </video>
         </td>
         <td style="padding:2.5%;width:60%;vertical-align:top">
-          <img loading="lazy" decoding="async" src="images/new.png" alt="NEW" style="width:40px;vertical-align:middle;margin-right:4px;">
           <h3 style="display:inline;">Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping</h3>
           <br>
           <strong>Dwip Dalal,</strong> Gautam Vashishtha, Utkarsh Mishra, Jeonghwan Kim, Madhav Kanda, Hyeonjeong Ha, Svetlana Lazebnik, Heng Ji,
